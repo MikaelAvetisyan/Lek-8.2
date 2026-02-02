@@ -1,0 +1,105 @@
+main{
+    border: 2px solid #D6001C;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+}
+
+div{
+   border: 2px solid #D6001C;
+    border-radius: 10px; 
+    margin: 15px;
+}
+
+#top{
+    display: flex;
+    flex-direction: column;
+    background-image: url(/img/snow_winter_trees.jpg);
+    padding: 7%;
+    background-size: cover;
+    background-position-y:-190px ;
+    text-align: center;
+}
+
+#left{
+    display: flex;
+    flex-direction: column;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.Align{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+
+#pic{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    border: 2px solid #D6001C;
+    border-radius: 10px;
+    align-items: center;
+    padding: 10px;
+}
+
+img{
+    max-height: 45px;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+h2{
+    padding: 10px;
+    border: 2px solid #D6001C;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#picure{
+    min-height: 100%;
+    max-width: 200px;
+    border: transparent;
+}
+
+h3{
+    text-align: center;
+    font-size: 35px;
+}
+
+#middle{
+    max-width: 1200px;
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1030px)
+{
+    #right{
+        display: none;
+    }
+}
+
+@media only screen and (max-width: 1031px)
+{
+    #right{
+        display: none;
+    }
+
+    #left{
+        display: none;
+    }
+
+    main{
+        width: 650px;
+    }
+
+    #top{
+        width: 560px;
+        flex-wrap: wrap;
+        align-content: center;
+    }
+
+    nav{
+        width: 800px;
+    }
+}
